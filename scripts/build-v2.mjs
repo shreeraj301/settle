@@ -9,6 +9,8 @@ await mkdir(out, { recursive: true });
 // Keep the offline download and the hosted app byte-for-byte identical.
 for (const [source, target] of [
   ["settle.html", "index.html"],
+  ["public/settle-card.png", "settle-card.png"],
+  ["public/favicon.svg", "favicon.svg"],
   ["public/robots.txt", "robots.txt"],
   ["public/sitemap.xml", "sitemap.xml"],
 ]) {
