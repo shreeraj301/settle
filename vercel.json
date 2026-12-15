@@ -4,6 +4,7 @@
   "installCommand": "",
   "buildCommand": "npm run build",
   "outputDirectory": "dist-v2",
+  "trailingSlash": false,
   "redirects": [
     {
       "source": "/app/:path*",
